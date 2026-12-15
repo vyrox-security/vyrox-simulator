@@ -5,6 +5,10 @@ All notable changes to the Vyrox attack simulator are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-15
+
+The Vyrox v1 platform release (see `vyrox-hq/releases/v1.md`). No functional changes since 0.2.0.
+
 ## [0.2.0] - 2026-06-14
 
 The demo-fire scenario suite plus CI for the public-facing simulator.
