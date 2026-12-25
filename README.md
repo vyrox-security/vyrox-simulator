@@ -1,7 +1,7 @@
 ![Vyrox Simulator Banner](assets/vyrox-simulator-banner.png)
 ![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
 ![Build](https://img.shields.io/badge/build-alpha-6a737d?style=flat-square)
-![Version](https://img.shields.io/badge/version-v0.2.0-005cc5?style=flat-square)
+![Version](https://img.shields.io/badge/version-v0.1.0-005cc5?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-bash-4eaa25?style=flat-square)
 
 Vyrox Simulator provides deterministic, redacted alert payload generation for integration testing and demos of the Vyrox ingestion and triage pipeline without touching production tenants. Pure shell scripts -- no Python, no Lua, no dependencies beyond `bash`, `openssl`, and `curl`.
